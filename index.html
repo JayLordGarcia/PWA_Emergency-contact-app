@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emergency Contact app</title>
+
+<link rel="manifest" href="manifest.json">
+
+<style>
+    h1{
+color: white;
+font-family: 'Arial Black', Arial, sans-serif;
+letter-spacing: 3px;
+text-shadow: 2px 2px 5px black;
+}
+
+body{
+font-family: Arial;
+text-align:center;
+margin:0;
+
+background-image: url(bg.jpg);
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+height: 100vh;
+}
+
+header{
+background:#d32f2f;
+color:white;
+padding:20px;
+font-size:22px;
+}
+
+.container{
+padding:20px;
+}
+
+.button{
+display:block;
+margin:15px auto;
+padding:18px;
+width:80%;
+max-width:300px;
+background:white;
+border-radius:10px;
+font-size:18px;
+text-decoration:none;
+color:black;
+box-shadow:0 3px 6px rgba(0,0,0,0.2);
+}
+
+.button:hover{
+background:#eee;
+}
+
+.sos{
+background:red;
+color:white;
+font-size:22px;
+font-weight:bold;
+}
+
+footer{
+margin-top:40px;
+font-size:14px;
+color:gray;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+Quick Help
+</header>
+<h1>CONTACTS</h1>
+
+<div class="container">
+
+<a class="button" href="+63998-967-3758">SJ MPS</a>
+
+<a class="button" href="+63915-734-2101">SJ RESPOND TEAM</a>
+
+<a class="button" href="+0909-365-2711">SJ BEUREU OF FIRE</a>
+
+<a class="button" href="09123456789">PUROK 1 BRGY. HALL</a>
+
+<br>
+
+<a class="button sos" href="911">EMERGENCY</a>
+
+</div>
+
+<footer>
+Community Emergency Contact App
+</footer>
+
+<script>
+if("serviceWorker" in navigator){
+navigator.serviceWorker.register("sw.js");
+}
+</script>
+
+</body>
+</html>
